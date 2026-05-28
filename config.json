@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "cartvetch",
+        "uuid": 14314706,
+        "checksum": "0qwb0u"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "production"
+    }
+}
