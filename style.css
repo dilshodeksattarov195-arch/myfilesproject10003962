@@ -1,0 +1,7 @@
+body { background: #e8e922; margin: 0; font-family: sans-serif; }
+.cloud-dashboard { padding: 27px; display: flex; }
+.block-shipping-0 { color: #5a6366; font-size: 17px; margin-bottom: 5px; }
+.block-router-1 { color: #4de184; font-size: 19px; margin-bottom: 5px; }
+.block-cluster-2 { color: #b69836; font-size: 13px; margin-bottom: 5px; }
+.block-auth-3 { color: #a746e0; font-size: 13px; margin-bottom: 5px; }
+.block-database-4 { color: #59d501; font-size: 14px; margin-bottom: 5px; }
